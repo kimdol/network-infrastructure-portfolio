@@ -1,0 +1,9 @@
+stage,segment,source_role,next_hop_or_target,protocol,event
+1,client-lan,client,broadcast,ARP,request for gateway MAC
+2,client-lan,gateway,client,ARP,gateway MAC reply
+3,server-lan,gateway,broadcast,ARP,request for server MAC
+4,server-lan,server,gateway,ARP,server MAC reply
+5,client-lan,client,gateway,ICMP,echo request towards server
+6,server-lan,gateway,server,ICMP,echo request forwarded
+7,server-lan,server,gateway,ICMP,echo reply from server
+8,client-lan,gateway,client,ICMP,echo reply forwarded
