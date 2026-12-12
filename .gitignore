@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+*.dmp
+*.exe
+*.dll
+*.zip
+*.hwp
+*.hwpx
+*.pdf
+*.ppt
+*.pptx
+*.lic
