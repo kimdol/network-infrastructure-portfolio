@@ -17,12 +17,4 @@
 [![VLAN 토폴로지와 장비별 주소·포트 설정](labs/images/vlan-and-trunk-topology.png)](labs/lab-configurations.md#vlan-and-trunk)
 
 - [Packet Tracer 프로젝트·상세 풀이](labs/README.md)
-- [학교과제에서 추가로 확인한 실습 9개](extended-labs/README.md)
-- [네트워크관리사 2급과의 대응 범위](certification-map.md)
-- [검증 환경과 결과](verification-results.md)
-
-## 주소 계획 검증 실행
-
-~~~sh
-python labs/check_address_plan.py
-~~~
+- [학교 과제에서 추가로 확인한 실습 9개](extended-labs/README.md)

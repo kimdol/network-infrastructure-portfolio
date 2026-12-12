@@ -23,7 +23,7 @@
 
 ## R · 결과
 
-제출 기록에 연결 진단 성공과 대역폭 변경 단계별 라우팅 표가 남아 있습니다. [IPv4 주소 검증](check_address_plan.py)은 정상 계획, 중복 서브넷, 무효 주소, 주소 용량 4개 검증을 통과했습니다. Packet Tracer 파일 7개의 장비 수와 링크 수를 [토폴로지 목록](packet-tracer-topologies.csv)에서 대조했습니다.
+제출 기록에 연결 진단 성공과 대역폭 변경 단계별 라우팅 표가 남아 있습니다. Packet Tracer 파일 7개의 장비 수와 링크 수를 [토폴로지 목록](packet-tracer-topologies.csv)에서 대조했습니다.
 
 ## 실습 이미지
 
@@ -31,7 +31,7 @@
 
 | 실습 | 이미지 | 설정과 명령 |
 | --- | --- | --- |
-| IPv4 서브넷팅 | [토폴로지](images/ipv4-subnetting-topology.png) · [주소 계획 검증 결과](images/ipv4-address-validation.png) | [상세 풀이](lab-configurations.md#ipv4-subnetting) |
+| IPv4 서브넷팅 | [토폴로지](images/ipv4-subnetting-topology.png) | [상세 풀이](lab-configurations.md#ipv4-subnetting) |
 | ARP·ICMP | [토폴로지](images/arp-and-icmp-topology.png) · [패킷 관찰 순서](images/arp-icmp-flow.png) | [상세 풀이](lab-configurations.md#arp-and-icmp) |
 | DNS·HTTP | [토폴로지](images/dns-and-http-topology.png) | [상세 풀이](lab-configurations.md#dns-and-http) |
 | ICMP Traceroute | [토폴로지](images/icmp-traceroute-topology.png) | [상세 풀이](lab-configurations.md#icmp-traceroute) |
