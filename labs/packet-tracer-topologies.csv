@@ -1,0 +1,9 @@
+lab,devices,links
+arp-and-icmp,4,2
+dns-and-http,7,5
+icmp-traceroute,5,4
+spanning-tree,19,16
+vlan-and-trunk,7,6
+ospf-routing,6,6
+ipv4-subnetting,15,14
+eigrp-variance,12,12
