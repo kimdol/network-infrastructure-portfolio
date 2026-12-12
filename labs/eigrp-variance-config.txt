@@ -1,0 +1,100 @@
+! EIGRP configuration from the four-router bandwidth and variance lab.
+! Apply commands to the corresponding routers in configuration mode.
+! Serial links: 10.1.10.0/24, 10.1.20.0/24, 172.19.95.0/24, 172.22.95.0/24.
+
+! RouterA
+
+hostname RouterA
+!
+interface FastEthernet0/0
+ ip address 10.1.1.1 255.255.255.0
+!
+interface FastEthernet0/1
+ shutdown
+!
+interface Serial0/0
+ ip address 10.1.10.1 255.255.255.0
+ clock rate 2000000
+!
+interface Serial0/1
+ bandwidth 256
+ ip address 172.22.95.1 255.255.255.0
+ clock rate 2000000
+!
+router eigrp 100
+ variance 5
+ network 10.0.0.0 0.0.255.255
+ network 10.1.0.0 0.0.255.255
+ network 172.22.95.0 0.0.0.255
+!
+
+! RouterB
+
+hostname RouterB
+!
+interface FastEthernet0/0
+ ip address 10.1.2.1 255.255.255.0
+!
+interface FastEthernet0/1
+ shutdown
+!
+interface Serial0/0
+ ip address 10.1.10.2 255.255.255.0
+!
+interface Serial0/1
+ ip address 10.1.20.1 255.255.255.0
+!
+router eigrp 100
+ network 10.0.0.0 0.0.255.255
+ network 10.1.0.0 0.0.255.255
+!
+
+! RouterD
+
+hostname RouterD
+!
+interface FastEthernet0/0
+ ip address 172.21.95.1 255.255.255.0
+!
+interface FastEthernet0/1
+ shutdown
+!
+interface Serial0/0
+ ip address 172.19.95.2 255.255.255.0
+ clock rate 2000000
+!
+interface Serial0/1
+ bandwidth 256
+ ip address 172.22.95.2 255.255.255.0
+!
+router eigrp 100
+ network 172.22.95.0 0.0.0.255
+ network 172.18.0.0 0.0.255.255
+ network 172.19.0.0 0.0.255.255
+ network 172.21.95.0 0.0.0.255
+!
+
+! RouterC
+
+hostname RouterC
+!
+interface FastEthernet0/0
+ ip address 172.20.1.1 255.255.255.0
+!
+interface FastEthernet0/1
+ shutdown
+!
+interface Serial0/0
+ ip address 10.1.20.2 255.255.255.0
+ clock rate 2000000
+!
+interface Serial0/1
+ ip address 172.19.95.1 255.255.255.0
+!
+router eigrp 100
+ network 172.20.1.0 0.0.0.255
+ network 172.18.0.0 0.0.255.255
+ network 172.19.0.0 0.0.255.255
+ network 10.0.0.0 0.0.255.255
+ network 10.1.0.0 0.0.255.255
+!
